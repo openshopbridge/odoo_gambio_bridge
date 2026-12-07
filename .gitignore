@@ -1,0 +1,12 @@
+﻿.env
+*.env
+MAIL_AUSNAHME.txt
+/*.csv
+*.log
+logs/
+backups/
+__pycache__/
+deploy/
+*.pdf
+*.zip
+credentials*
